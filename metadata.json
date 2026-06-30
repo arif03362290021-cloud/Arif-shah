@@ -1,0 +1,6 @@
+{
+  "name": "Arif.edu",
+  "description": "Educational Resource Interface for Future (Arif.edu) is a modern academic repository and companion built for BS Computer Science students to securely store, organize, and view academic photos, PDFs, lectures, presentations, notes, and code files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
